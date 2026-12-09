@@ -2324,7 +2324,7 @@ function startVideo() {
     height: height,
     width: width,
     videoId: videoID,
-    playerVars: { autoplay: 1, controls: 1, mute: 1 },
+    playerVars: { autoplay: 1, controls: 1, mute: 0 },
     events: {
       onReady: function(event) { event.target.playVideo(); },
       onStateChange: onPlayerStateChange
@@ -2368,7 +2368,7 @@ function InitialVideoYT() {
     height: height,
     width: width,
     videoId: videoID,
-    playerVars: { autoplay: 1, controls: 1, mute: 1 },
+    playerVars: { autoplay: 1, controls: 1, mute: 0 },
     events: {
       onReady: function(event) {
         event.target.playVideo();
@@ -2434,7 +2434,7 @@ function BottomVideo() {
     height: "100%",
     width: "100%",
     videoId: videoID,
-    playerVars: { autoplay: 1, controls: 1, mute: 1 },
+    playerVars: { autoplay: 1, controls: 1, mute: 0 },
     events: {
       onReady: function(event) { event.target.playVideo(); },
       onStateChange: onPlayerStateChange
